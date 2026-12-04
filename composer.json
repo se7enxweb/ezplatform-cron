@@ -7,7 +7,7 @@
             "email": "dev-team@ez.no"
         }
     ],
-    "license": "TTL-2.0",
+    "license": "LicenseRef-eZ-TTL-2.0",
     "autoload": {
         "psr-4": {
             "EzSystems\\Cron\\": "lib",
